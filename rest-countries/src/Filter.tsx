@@ -51,15 +51,6 @@ const Filter = ({ selectedRegion, onRegionChange }: FilterProps) => {
             {filter}
           </a>
         ))}
-        {/* <a href="#" className="rounded-t-md">
-          Africa
-        </a>
-        <a href="#">America</a>
-        <a href="#">Asia</a>
-        <a href="#">Europe</a>
-        <a href="#" className="rounded-b-md">
-          Oceania
-        </a> */}
       </div>
     </div>
   );
