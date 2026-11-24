@@ -2,13 +2,13 @@ import { useContext } from "react";
 import { ThemeContext } from "./ThemeContext";
 
 const ToggleButton = () => {
-  const { toggleTheme } = useContext(ThemeContext);
+  const { theme, toggleTheme } = useContext(ThemeContext);
 
   return (
     <div>
       <button
         aria-label="Toggle Dark Mode"
-        aria-pressed="false"
+        aria-pressed={theme === "dark"}
         className="flex items-center gap-2 text-grey-950 cursor-pointer font-semibold dark:text-white"
         onClick={toggleTheme}
       >

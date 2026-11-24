@@ -17,7 +17,7 @@ const SearchBar = () => {
     <div>
       <input
         className="px-4 py-3 w-full lg:w-100 shadow-md shadow-grey-90 rounded-md mt-6 mb-4 dark:bg-blue-900 dark:text-white"
-        type="text"
+        type="search"
         placeholder="🔍︎      Search for a country..."
         value={searchTerm}
         onChange={(e) => setSearchTerm(e.target.value)}
